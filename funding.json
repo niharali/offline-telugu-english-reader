@@ -22,7 +22,9 @@
       "repositoryUrl": {
         "url": "https://github.com/niharali/offline-telugu-english-reader"
       },
-      "licenses": ["Apache-2.0"],
+      "licenses": [
+        "spdx:MIT"
+      ],
       "tags": [
         "accessibility",
         "telugu",
