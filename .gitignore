@@ -1,0 +1,8 @@
+/vendor/
+/models/
+/.asset-stage-*/
+/.venv/
+__pycache__/
+*.pyc
+/evidence/*.wav
+/evidence/*.png

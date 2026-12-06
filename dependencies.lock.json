@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "name": "tesseract.min.js",
+      "kind": "copy",
+      "urls": [
+        "https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/tesseract.min.js",
+        "https://unpkg.com/tesseract.js@7.0.0/dist/tesseract.min.js"
+      ],
+      "sha256": "000c27d9cd0def655f77b36c72a389c0ab13793aa31cb4d7aab56d09c0afbc7e"
+    },
+    {
+      "name": "worker.min.js",
+      "kind": "copy",
+      "urls": [
+        "https://cdn.jsdelivr.net/npm/tesseract.js@7.0.0/dist/worker.min.js",
+        "https://unpkg.com/tesseract.js@7.0.0/dist/worker.min.js"
+      ],
+      "sha256": "576b7df7e3393e137e51849357c9adb53fe7ac1bb69bfa06cf3d61520f182c6d"
+    },
+    {
+      "name": "tesseract-core-lstm.js",
+      "kind": "copy",
+      "urls": [
+        "https://cdn.jsdelivr.net/npm/tesseract.js-core@7.0.0/tesseract-core-lstm.js",
+        "https://unpkg.com/tesseract.js-core@7.0.0/tesseract-core-lstm.js"
+      ],
+      "sha256": "6510efc4e8b45c5465df30679b9911ffe0071cd2ee982fa064e6f5136ef2de85"
+    },
+    {
+      "name": "tesseract-core-lstm.wasm",
+      "kind": "copy",
+      "urls": [
+        "https://cdn.jsdelivr.net/npm/tesseract.js-core@7.0.0/tesseract-core-lstm.wasm",
+        "https://unpkg.com/tesseract.js-core@7.0.0/tesseract-core-lstm.wasm"
+      ],
+      "sha256": "66b17df6e20c5329a17ffa9c202a47eaa3e32500b253d4c7f38e7f2bc01457c3"
+    },
+    {
+      "name": "eng.traineddata",
+      "kind": "model",
+      "urls": [
+        "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/eng.traineddata",
+        "https://cdn.jsdelivr.net/gh/tesseract-ocr/tessdata_fast@87416418657359cb625c412a48b6e1d6d41c29bd/eng.traineddata"
+      ],
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    },
+    {
+      "name": "tel.traineddata",
+      "kind": "model",
+      "urls": [
+        "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/87416418657359cb625c412a48b6e1d6d41c29bd/tel.traineddata",
+        "https://cdn.jsdelivr.net/gh/tesseract-ocr/tessdata_fast@87416418657359cb625c412a48b6e1d6d41c29bd/tel.traineddata"
+      ],
+      "sha256": "d10691fddd5b67802e1c12800ebb321d3b8bcd8d24a2ac3ff206f93188c04ab5"
+    },
+    {
+      "name": "espeak-ng-emscripten-0.3.5.tgz",
+      "kind": "speech",
+      "urls": [
+        "https://registry.npmjs.org/@echogarden/espeak-ng-emscripten/-/espeak-ng-emscripten-0.3.5.tgz"
+      ],
+      "sha256": "6b0bac048e123de9a690e3fe79346ed377c18797e9b09c3e0d8761a3ac00abe6"
+    }
+  ],
+  "installed_sha256": {
+    "vendor/tesseract.min.js": "000c27d9cd0def655f77b36c72a389c0ab13793aa31cb4d7aab56d09c0afbc7e",
+    "vendor/worker.min.js": "576b7df7e3393e137e51849357c9adb53fe7ac1bb69bfa06cf3d61520f182c6d",
+    "vendor/tesseract-core-lstm.js": "6510efc4e8b45c5465df30679b9911ffe0071cd2ee982fa064e6f5136ef2de85",
+    "vendor/tesseract-core-lstm.wasm": "66b17df6e20c5329a17ffa9c202a47eaa3e32500b253d4c7f38e7f2bc01457c3",
+    "models/eng.traineddata.gz": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "models/tel.traineddata.gz": "d10691fddd5b67802e1c12800ebb321d3b8bcd8d24a2ac3ff206f93188c04ab5",
+    "vendor/espeak-ng.js": "3502d997af2640e54518a06845776c8507bfeebd8ff75f80176370e35de9896b",
+    "vendor/espeak-voices-1.bin": "b89713b52d19e4bc050865389616bf40d3bc70f6b5d3427e72f8b880935067f3",
+    "vendor/espeak-voices-2.bin": "809652f1d1ef75839e00d30635e778a6b0aa15cb5919d942b1fb1d5dcf6d88b2",
+    "vendor/espeak-voices-3.bin": "99f84595393504c818fbd8a0db280aa219da85e6d66d4e2fa3186c3ec91935b6",
+    "vendor/espeak-voices-4.bin": "c7c7ffb5f600fb801f7ca1600b2beaf8be22d775a30af3809d426b32106b840f",
+    "vendor/espeak-voices-5.bin": "7328c1fcfae5fb194076c751d9fa917a5f2d2a2ab38e307d78937fe9a5dec68e",
+    "vendor/espeak-voices-6.bin": "4f8bb757f0472fe2ce1461c76c79c8dea96420f818afed03f848f09c0a6da757",
+    "vendor/espeak-voices-7.bin": "2d53ca96621e4f9a4e2808c57441b5bfa2a2ab14e19f7e916a975eb0cf6a77b3"
+  }
+}
