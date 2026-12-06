@@ -40,7 +40,7 @@
         "status": "inactive",
         "name": "First open release and accessibility pilot",
         "description": "I am requesting INR 5,00,000 over four months to improve the offline Telugu–English document reader and evaluate it with people with low vision in Telangana. The budget includes INR 2,70,000 for 360 hours of engineering and testing, INR 30,000 to prepare and independently check 200 bilingual notice images, INR 75,000 for participant compensation and accessible pilot sessions, INR 60,000 for device hire and field travel, INR 20,000 for cloud computing, and INR 45,000 for 60 hours of documentation and release work. In month one, I will measure the current reader recognition errors on synthetic or permission-cleared notices. In month two, I will use up to INR 9,000 of the cloud budget for GPU time to compare an alternative OCR model, then check its accuracy and speed on physical devices. User documents and speech will continue to be processed on their own devices. In month three, subject to recruitment and approvals, I plan to run two reading sessions with up to 15 people with low vision per session and record task completion, reading errors, and feedback on Telugu speech. In month four, I will use those findings to improve the reader and publish accessible guides and aggregate evaluation results. I will select and document a license for the original application code before describing it as open source.",
-        "amount": 500000,
+        "amount": "500000",
         "currency": "INR",
         "frequency": "one-time",
         "channels": []
