@@ -48,7 +48,7 @@
         "guid": "first-open-release",
         "status": "active",
         "name": "First open release and accessibility pilot",
-        "description": "INR 5,00,000 over 4 months to improve the offline Telugu-English reader and run two 15-person low-vision pilots in Telangana. Budget: INR 2.7L engineering, 75k pilots, 60k devices/travel, 45k docs/release, 30k bilingual dataset (200 images), 20k cloud OCR testing."
+        "description": "INR 2.7L engineering, 75k pilots, 60k devices-travel, 45k docs-release, 30k bilingual dataset (200 images), 20k cloud OCR testing."
         "amount": 500000,
         "currency": "INR",
         "frequency": "one-time",
