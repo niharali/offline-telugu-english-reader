@@ -15,7 +15,7 @@
     {
       "guid": "offline-telugu-reader",
       "name": "Offline Telugu-English Document Reader for People with Low Vision",
-      "description": "A browser prototype recognizes Telugu and English text from page images, provides an editable transcript, and reads text aloud locally after initial setup. An automated offline test recognized all five lines of a synthetic bilingual notice and generated non-silent speech. Testing with people with low vision, physical-phone testing, native-speaker review, and selection of a license for the original application code are pending.",
+      "description": "A browser prototype recognizes Telugu and English text from page images, provides an editable transcript, and reads text aloud locally after initial setup. An automated offline test recognized all five lines of a synthetic bilingual notice and generated non-silent speech. ",
       "webpageUrl": {
         "url": "https://sru.edu.in/faculty/55-dr-mohammed-ali-shaik"
       },
